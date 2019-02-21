@@ -5,7 +5,7 @@ Welcome to the ariot19 wiki!
 * Fredrik
 * Alex
 * Johan J
-### Johan S: Torslanda? Lindholmen?
+### Johan S: Aptiv office
 * 
 * 
 * 
