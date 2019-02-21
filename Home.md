@@ -4,7 +4,7 @@ Welcome to the ariot19 wiki!
 ### Lars-Christian: Aptiv office
 * Fredrik
 * Alex
-* 
+* Johan J
 ### Johan S: Torslanda? Lindholmen?
 * 
 * 
