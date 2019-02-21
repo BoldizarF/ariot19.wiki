@@ -6,6 +6,6 @@ Welcome to the ariot19 wiki!
 * Alex
 * Johan J
 ### Johan S: Aptiv office
-* 
-* 
+* David
+* Sebastian
 * 
