@@ -1,2 +1,5 @@
-# Badges 
-![](https://www.ariot.no/img/badges/badge-early-delivery.png)
+* First brunch
+* Force build
+* Solder Soldier
+* Three dimensions
+* Smart camp
